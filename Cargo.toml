@@ -21,6 +21,7 @@ members = [
     "boards/esp32-c3-devkitM-1",
     "boards/cy8cproto_62_4343_w",
     "boards/clue_nrf52840",
+    "boards/framework_laptop16_keyboard",
     "boards/veer_el2_sim",
     "boards/hail",
     "boards/hifive_inventor",

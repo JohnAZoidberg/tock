@@ -411,6 +411,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "framework_laptop16_keyboard"
+version = "0.2.3-dev"
+dependencies = [
+ "capsules-core",
+ "capsules-extra",
+ "capsules-system",
+ "components",
+ "cortexm0p",
+ "enum_primitive",
+ "kernel",
+ "rp2040",
+ "tock_build_scripts",
+]
+
+[[package]]
 name = "generic-array"
 version = "0.14.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
